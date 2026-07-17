@@ -1,0 +1,259 @@
+/* ==========================================
+   Transfer Form Card
+========================================== */
+
+.transfer-card {
+  width: 100%;
+  max-width: 550px;
+
+  background: #ffffff;
+
+  padding: 30px;
+
+  border-radius: 24px;
+
+  box-shadow: 0 10px 30px rgba(0,0,0,.08);
+
+  transition: all .3s ease;
+}
+
+.transfer-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 18px 35px rgba(0,0,0,.12);
+}
+
+/* ==========================================
+   Header
+========================================== */
+
+.transfer-header {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.transfer-header h2 {
+  color: #1a73e8;
+  font-size: 30px;
+  margin-bottom: 8px;
+}
+
+.transfer-header p {
+  color: #666;
+  font-size: 15px;
+}
+
+/* ==========================================
+   Form
+========================================== */
+
+.form-group {
+  margin-bottom: 22px;
+}
+
+.form-group label {
+  display: block;
+
+  margin-bottom: 8px;
+
+  font-weight: 600;
+
+  color: #333;
+
+  font-size: 15px;
+}
+
+.form-group input {
+  width: 100%;
+
+  padding: 14px 16px;
+
+  border: 1px solid #dcdcdc;
+
+  border-radius: 12px;
+
+  outline: none;
+
+  font-size: 15px;
+
+  transition: .3s;
+
+  box-sizing: border-box;
+}
+
+.form-group input:focus {
+  border-color: #1a73e8;
+  box-shadow: 0 0 0 4px rgba(26,115,232,.12);
+}
+
+/* ==========================================
+   Message Box
+========================================== */
+
+.message-box {
+  margin-bottom: 20px;
+
+  padding: 14px;
+
+  border-radius: 10px;
+
+  background: #eef5ff;
+
+  color: #1a73e8;
+
+  font-weight: 500;
+
+  text-align: center;
+}
+
+/* ==========================================
+   Button
+========================================== */
+
+.send-btn {
+  width: 100%;
+
+  padding: 15px;
+
+  border: none;
+
+  border-radius: 12px;
+
+  background: linear-gradient(135deg,#1a73e8,#4285f4);
+
+  color: white;
+
+  font-size: 16px;
+
+  font-weight: 600;
+
+  cursor: pointer;
+
+  transition: .3s;
+}
+
+.send-btn:hover:not(:disabled) {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 18px rgba(26,115,232,.3);
+}
+
+.send-btn:active {
+  transform: scale(.98);
+}
+
+.send-btn:disabled {
+  opacity: .7;
+  cursor: not-allowed;
+}
+
+/* ==========================================
+   Tablet
+========================================== */
+
+@media (max-width:768px){
+
+  .transfer-card{
+
+    max-width:100%;
+
+    padding:25px;
+  }
+
+  .transfer-header h2{
+
+    font-size:26px;
+  }
+
+}
+
+/* ==========================================
+   Mobile
+========================================== */
+
+@media (max-width:576px){
+
+  .transfer-card{
+
+    padding:20px;
+
+    border-radius:18px;
+  }
+
+  .transfer-header{
+
+    margin-bottom:25px;
+  }
+
+  .transfer-header h2{
+
+    font-size:22px;
+  }
+
+  .transfer-header p{
+
+    font-size:14px;
+  }
+
+  .form-group{
+
+    margin-bottom:18px;
+  }
+
+  .form-group input{
+
+    padding:13px;
+    font-size:14px;
+  }
+
+  .send-btn{
+
+    padding:14px;
+    font-size:15px;
+  }
+
+}
+
+/* ==========================================
+   Small Mobile
+========================================== */
+
+@media (max-width:400px){
+
+  .transfer-card{
+
+    padding:16px;
+  }
+
+  .transfer-header h2{
+
+    font-size:20px;
+  }
+
+  .form-group label{
+
+    font-size:14px;
+  }
+
+  .form-group input{
+
+    font-size:13px;
+  }
+
+  .send-btn{
+
+    font-size:14px;
+  }
+
+}
+
+/* ==========================================
+   Large Desktop
+========================================== */
+
+@media (min-width:1400px){
+
+  .transfer-card{
+
+    max-width:600px;
+  }
+
+}

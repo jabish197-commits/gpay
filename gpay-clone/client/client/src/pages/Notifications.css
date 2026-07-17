@@ -1,0 +1,277 @@
+/* =====================================
+   Notifications Page
+===================================== */
+
+.notifications-page {
+  width: 100%;
+  min-height: calc(100vh - 80px);
+  padding: 25px;
+  background: #f5f7fb;
+}
+
+/* =====================================
+   Header
+===================================== */
+
+.notifications-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 25px;
+}
+
+.notifications-header h2 {
+  font-size: 30px;
+  color: #1a73e8;
+  font-weight: 700;
+}
+
+.notifications-header p {
+  color: #777;
+  margin-top: 5px;
+  font-size: 14px;
+}
+
+.mark-all-btn {
+  border: none;
+  background: #1a73e8;
+  color: #fff;
+  padding: 10px 18px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: .3s;
+}
+
+.mark-all-btn:hover {
+  background: #1558b0;
+}
+
+/* =====================================
+   Notification List
+===================================== */
+
+.notification-list {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+/* =====================================
+   Notification Card
+===================================== */
+
+.notification-card {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+
+  background: #fff;
+  padding: 18px;
+  border-radius: 16px;
+
+  box-shadow: 0 5px 18px rgba(0,0,0,.08);
+
+  transition: .3s;
+  cursor: pointer;
+}
+
+.notification-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 25px rgba(0,0,0,.12);
+}
+
+.notification-card.unread {
+  border-left: 5px solid #1a73e8;
+}
+
+.notification-card.read {
+  opacity: .85;
+}
+
+/* =====================================
+   Icon
+===================================== */
+
+.notification-icon {
+  width: 60px;
+  height: 60px;
+
+  border-radius: 50%;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background: #e8f0fe;
+
+  font-size: 28px;
+  flex-shrink: 0;
+}
+
+/* =====================================
+   Content
+===================================== */
+
+.notification-content {
+  flex: 1;
+}
+
+.notification-content h4 {
+  margin-bottom: 6px;
+  color: #222;
+  font-size: 17px;
+}
+
+.notification-content p {
+  color: #666;
+  line-height: 1.6;
+  font-size: 14px;
+}
+
+.notification-time {
+  margin-top: 8px;
+  font-size: 12px;
+  color: #999;
+}
+
+/* =====================================
+   Status
+===================================== */
+
+.notification-status {
+  display: flex;
+  align-items: center;
+}
+
+.unread-dot {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: #1a73e8;
+}
+
+/* =====================================
+   Empty State
+===================================== */
+
+.empty-notifications {
+  text-align: center;
+  margin-top: 80px;
+  color: #888;
+}
+
+.empty-notifications img {
+  width: 180px;
+  margin-bottom: 20px;
+}
+
+.empty-notifications h3 {
+  margin-bottom: 10px;
+  color: #444;
+}
+
+.empty-notifications p {
+  color: #777;
+}
+
+/* =====================================
+   Tablet
+===================================== */
+
+@media (max-width:992px){
+
+.notifications-page{
+padding:20px;
+}
+
+.notifications-header h2{
+font-size:26px;
+}
+
+.notification-card{
+padding:16px;
+}
+
+.notification-icon{
+width:55px;
+height:55px;
+font-size:24px;
+}
+
+}
+
+/* =====================================
+   Mobile
+===================================== */
+
+@media (max-width:768px){
+
+.notifications-page{
+padding:15px;
+}
+
+.notifications-header{
+flex-direction:column;
+align-items:flex-start;
+gap:15px;
+}
+
+.mark-all-btn{
+width:100%;
+}
+
+.notification-card{
+flex-direction:column;
+align-items:flex-start;
+}
+
+.notification-icon{
+width:55px;
+height:55px;
+}
+
+.notification-status{
+align-self:flex-end;
+}
+
+}
+
+/* =====================================
+   Small Mobile
+===================================== */
+
+@media (max-width:480px){
+
+.notifications-header h2{
+font-size:22px;
+}
+
+.notification-content h4{
+font-size:15px;
+}
+
+.notification-content p{
+font-size:13px;
+}
+
+.notification-icon{
+width:50px;
+height:50px;
+font-size:22px;
+}
+
+}
+
+/* =====================================
+   Scrollbar
+===================================== */
+
+.notification-list::-webkit-scrollbar{
+width:6px;
+}
+
+.notification-list::-webkit-scrollbar-thumb{
+background:#c8d1e0;
+border-radius:20px;
+}

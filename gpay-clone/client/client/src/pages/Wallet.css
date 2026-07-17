@@ -1,0 +1,277 @@
+/* ==========================================
+   Wallet Page
+========================================== */
+
+.wallet-content {
+  margin-left: 250px;
+  min-height: 100vh;
+  background: #f5f7fb;
+  transition: margin-left 0.3s ease;
+}
+
+/* ==========================================
+   Container
+========================================== */
+
+.wallet-container {
+  padding: 25px;
+}
+
+/* ==========================================
+   Header
+========================================== */
+
+.wallet-header {
+  margin-bottom: 30px;
+}
+
+.wallet-header h1 {
+  font-size: 34px;
+  font-weight: 700;
+  color: #222;
+  margin-bottom: 8px;
+}
+
+.wallet-header p {
+  color: #666;
+  font-size: 16px;
+}
+
+/* ==========================================
+   Loading Box
+========================================== */
+
+.loading-box {
+  background: white;
+  padding: 35px;
+  border-radius: 16px;
+  text-align: center;
+  box-shadow: 0 5px 15px rgba(0,0,0,.08);
+}
+
+/* ==========================================
+   Wallet Actions
+========================================== */
+
+.wallet-actions-grid {
+  display: grid;
+
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+
+  gap: 25px;
+
+  margin-top: 30px;
+}
+
+.action-card {
+  background: white;
+
+  padding: 25px;
+
+  border-radius: 18px;
+
+  box-shadow: 0 6px 18px rgba(0,0,0,.08);
+
+  transition: all .3s ease;
+
+  cursor: pointer;
+}
+
+.action-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 24px rgba(0,0,0,.12);
+}
+
+.action-card h3 {
+  font-size: 22px;
+  margin-bottom: 12px;
+  color: #222;
+}
+
+.action-card p {
+  color: #666;
+  line-height: 1.6;
+  font-size: 15px;
+}
+
+/* ==========================================
+   Wallet Summary Card
+========================================== */
+
+.wallet-summary {
+  background: linear-gradient(135deg, #1a73e8, #4285f4);
+  color: white;
+
+  border-radius: 20px;
+
+  padding: 30px;
+
+  margin-bottom: 30px;
+
+  box-shadow: 0 10px 25px rgba(26,115,232,.25);
+}
+
+.wallet-summary h2 {
+  margin-bottom: 10px;
+  font-size: 20px;
+}
+
+.wallet-summary h1 {
+  font-size: 42px;
+  margin: 0;
+}
+
+.wallet-summary p {
+  margin-top: 10px;
+  opacity: .9;
+}
+
+/* ==========================================
+   Recent Activity
+========================================== */
+
+.recent-transactions {
+  margin-top: 35px;
+}
+
+.recent-transactions h2 {
+  margin-bottom: 20px;
+  color: #222;
+}
+
+/* ==========================================
+   Laptop
+========================================== */
+
+@media (max-width:1024px){
+
+  .wallet-content{
+    margin-left:220px;
+  }
+
+  .wallet-container{
+    padding:20px;
+  }
+
+}
+
+/* ==========================================
+   Tablet
+========================================== */
+
+@media (max-width:768px){
+
+  .wallet-content{
+    margin-left:80px;
+  }
+
+  .wallet-container{
+    padding:18px;
+  }
+
+  .wallet-header h1{
+    font-size:30px;
+  }
+
+  .wallet-actions-grid{
+    grid-template-columns:repeat(2,1fr);
+  }
+
+  .wallet-summary h1{
+    font-size:36px;
+  }
+
+}
+
+/* ==========================================
+   Mobile
+========================================== */
+
+@media (max-width:576px){
+
+  .wallet-content{
+    margin-left:70px;
+  }
+
+  .wallet-container{
+    padding:15px;
+  }
+
+  .wallet-header h1{
+    font-size:26px;
+  }
+
+  .wallet-header p{
+    font-size:14px;
+  }
+
+  .wallet-actions-grid{
+    grid-template-columns:1fr;
+  }
+
+  .wallet-summary{
+    padding:20px;
+  }
+
+  .wallet-summary h1{
+    font-size:32px;
+  }
+
+  .action-card{
+    padding:20px;
+  }
+
+}
+
+/* ==========================================
+   Small Mobile
+========================================== */
+
+@media (max-width:400px){
+
+  .wallet-content{
+    margin-left:70px;
+  }
+
+  .wallet-container{
+    padding:10px;
+  }
+
+  .wallet-header h1{
+    font-size:22px;
+  }
+
+  .wallet-summary{
+    padding:18px;
+  }
+
+  .wallet-summary h1{
+    font-size:28px;
+  }
+
+  .action-card h3{
+    font-size:18px;
+  }
+
+  .action-card p{
+    font-size:14px;
+  }
+
+}
+
+/* ==========================================
+   Large Desktop
+========================================== */
+
+@media (min-width:1400px){
+
+  .wallet-content{
+    margin-left:270px;
+  }
+
+  .wallet-container{
+    max-width:1500px;
+    margin:auto;
+  }
+
+}

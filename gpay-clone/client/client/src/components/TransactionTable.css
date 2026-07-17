@@ -1,0 +1,290 @@
+/* ==========================================
+   Transaction Table Container
+========================================== */
+
+.table-container {
+  width: 100%;
+
+  background: #ffffff;
+
+  padding: 30px;
+
+  border-radius: 24px;
+
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+
+  overflow-x: auto;
+
+  transition: all 0.3s ease;
+}
+
+.table-container:hover {
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.12);
+}
+
+/* ==========================================
+   Header
+========================================== */
+
+.table-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  margin-bottom: 25px;
+}
+
+.table-header h2 {
+  color: #1a73e8;
+  font-size: 28px;
+  font-weight: 700;
+}
+
+/* ==========================================
+   Table
+========================================== */
+
+table {
+  width: 100%;
+
+  border-collapse: collapse;
+
+  min-width: 750px;
+}
+
+thead {
+  background: #f5f7fb;
+}
+
+th {
+  padding: 16px;
+
+  text-align: left;
+
+  font-size: 15px;
+
+  color: #555;
+
+  font-weight: 600;
+
+  white-space: nowrap;
+}
+
+td {
+  padding: 16px;
+
+  border-bottom: 1px solid #ececec;
+
+  color: #444;
+
+  white-space: nowrap;
+
+  font-size: 14px;
+}
+
+tbody tr {
+  transition: 0.25s;
+}
+
+tbody tr:hover {
+  background: #f9fbff;
+}
+
+/* ==========================================
+   Amount
+========================================== */
+
+.amount {
+  font-weight: bold;
+  font-size: 15px;
+}
+
+.amount.credit {
+  color: #16a34a;
+}
+
+.amount.debit {
+  color: #dc2626;
+}
+
+/* ==========================================
+   Status
+========================================== */
+
+.status {
+  display: inline-block;
+
+  padding: 6px 14px;
+
+  border-radius: 20px;
+
+  font-size: 12px;
+
+  font-weight: 600;
+
+  text-align: center;
+}
+
+.success {
+  background: #dcfce7;
+  color: #15803d;
+}
+
+.pending {
+  background: #fef9c3;
+  color: #ca8a04;
+}
+
+.failed {
+  background: #fee2e2;
+  color: #b91c1c;
+}
+
+/* ==========================================
+   Empty State
+========================================== */
+
+.empty-state {
+  text-align: center;
+
+  padding: 60px 20px;
+
+  color: #888;
+}
+
+.empty-state h3 {
+  margin-top: 15px;
+  color: #444;
+}
+
+.empty-state p {
+  margin-top: 8px;
+  font-size: 15px;
+}
+
+/* ==========================================
+   Scrollbar
+========================================== */
+
+.table-container::-webkit-scrollbar {
+  height: 8px;
+}
+
+.table-container::-webkit-scrollbar-thumb {
+  background: #c5c5c5;
+  border-radius: 20px;
+}
+
+.table-container::-webkit-scrollbar-track {
+  background: #f2f2f2;
+}
+
+/* ==========================================
+   Tablet
+========================================== */
+
+@media (max-width: 992px) {
+
+  .table-container {
+    padding: 25px;
+  }
+
+  .table-header h2 {
+    font-size: 24px;
+  }
+
+}
+
+/* ==========================================
+   Mobile
+========================================== */
+
+@media (max-width: 768px) {
+
+  .table-container {
+    padding: 20px;
+    border-radius: 18px;
+  }
+
+  .table-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+  }
+
+  .table-header h2 {
+    font-size: 22px;
+  }
+
+  table {
+    min-width: 650px;
+  }
+
+  th,
+  td {
+    padding: 12px;
+    font-size: 13px;
+  }
+
+  .status {
+    font-size: 11px;
+    padding: 5px 10px;
+  }
+
+}
+
+/* ==========================================
+   Small Mobile
+========================================== */
+
+@media (max-width: 480px) {
+
+  .table-container {
+    padding: 15px;
+  }
+
+  .table-header h2 {
+    font-size: 20px;
+  }
+
+  table {
+    min-width: 600px;
+  }
+
+  th,
+  td {
+    padding: 10px;
+    font-size: 12px;
+  }
+
+  .amount {
+    font-size: 13px;
+  }
+
+  .status {
+    font-size: 10px;
+    padding: 4px 8px;
+  }
+
+}
+
+/* ==========================================
+   Large Desktop
+========================================== */
+
+@media (min-width: 1400px) {
+
+  .table-container {
+    padding: 35px;
+  }
+
+  .table-header h2 {
+    font-size: 30px;
+  }
+
+  th,
+  td {
+    font-size: 15px;
+  }
+
+}

@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Gpay</string>
+    <string name="title_activity_main">Gpay</string>
+    <string name="package_name">com.jabish.Gpayclone</string>
+    <string name="custom_url_scheme">com.jabish.Gpayclone</string>
+</resources>

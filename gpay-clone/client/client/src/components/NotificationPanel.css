@@ -1,0 +1,469 @@
+/* ===========================
+   Notification Panel
+=========================== */
+
+.notification-panel {
+  position: absolute;
+  top: 75px;
+  right: 20px;
+
+  width: 380px;
+  max-height: 520px;
+
+  background: #ffffff;
+
+  border-radius: 18px;
+
+  box-shadow: 0 12px 35px rgba(0, 0, 0, 0.15);
+
+  overflow: hidden;
+
+  z-index: 9999;
+
+  animation: slideDown 0.25s ease;
+}
+
+/* ===========================
+   Header
+=========================== */
+
+.notification-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  padding: 18px 20px;
+
+  border-bottom: 1px solid #eeeeee;
+
+  background: #ffffff;
+}
+
+.notification-header h3 {
+  margin: 0;
+  color: #1a73e8;
+  font-size: 20px;
+  font-weight: 700;
+}
+
+.close-btn {
+  width: 36px;
+  height: 36px;
+
+  border: none;
+  border-radius: 50%;
+
+  cursor: pointer;
+
+  background: #f3f4f6;
+
+  transition: 0.25s;
+}
+
+.close-btn:hover {
+  background: #e5e7eb;
+}
+
+/* ===========================
+   Notification List
+=========================== */
+
+.notification-list {
+  max-height: 370px;
+  overflow-y: auto;
+}
+
+.notification-list::-webkit-scrollbar {
+  width: 6px;
+}
+
+.notification-list::-webkit-scrollbar-thumb {
+  background: #d6d6d6;
+  border-radius: 10px;
+}
+
+.notification-item {
+  display: flex;
+  gap: 15px;
+
+  padding: 18px;
+
+  cursor: pointer;
+
+  transition: 0.25s;
+
+  border-bottom: 1px solid #f1f1f1;
+}
+
+.notification-item:hover {
+  background: #f8fbff;
+}
+
+.notification-item.unread {
+  background: #eef6ff;
+}
+
+.notification-icon {
+  width: 52px;
+  height: 52px;
+
+  border-radius: 50%;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  background: #e8f0fe;
+
+  font-size: 24px;
+
+  flex-shrink: 0;
+}
+
+.notification-content {
+  flex: 1;
+}
+
+.notification-content h4 {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+
+  margin: 0;
+
+  font-size: 16px;
+  color: #222;
+}
+
+.notification-content p {
+  margin: 8px 0;
+
+  color: #666;
+
+  line-height: 1.5;
+
+  font-size: 14px;
+}
+
+.notification-time {
+  font-size: 12px;
+  color: #999;
+}
+
+/* ===========================
+   Unread Dot
+=========================== */
+
+.unread-dot {
+  width: 8px;
+  height: 8px;
+
+  border-radius: 50%;
+
+  background: #1a73e8;
+}
+
+/* ===========================
+   Footer
+=========================== */
+
+.notification-footer {
+  display: flex;
+
+  justify-content: space-between;
+
+  gap: 10px;
+
+  padding: 15px;
+
+  border-top: 1px solid #eeeeee;
+
+  background: #ffffff;
+}
+
+.mark-read-btn,
+.view-all-btn {
+  flex: 1;
+
+  border: none;
+
+  padding: 12px;
+
+  border-radius: 10px;
+
+  cursor: pointer;
+
+  font-weight: 600;
+
+  transition: 0.25s;
+}
+
+.mark-read-btn {
+  background: #e8f0fe;
+  color: #1a73e8;
+}
+
+.mark-read-btn:hover {
+  background: #d2e3fc;
+}
+
+.view-all-btn {
+  background: #1a73e8;
+  color: white;
+}
+
+.view-all-btn:hover {
+  background: #1558c0;
+}
+
+/* ===========================
+   Empty State
+=========================== */
+
+.notification-empty {
+  padding: 60px 25px;
+
+  text-align: center;
+}
+
+.empty-icon {
+  font-size: 55px;
+}
+
+.notification-empty h4 {
+  margin-top: 20px;
+  color: #333;
+}
+
+.notification-empty p {
+  margin-top: 8px;
+  color: gray;
+}
+
+/* ===========================
+   Animation
+=========================== */
+
+@keyframes slideDown {
+
+  from {
+    opacity: 0;
+    transform: translateY(-15px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+
+}
+
+/* ==================================
+        Laptop
+================================== */
+
+@media (max-width:1200px){
+
+.notification-panel{
+
+width:360px;
+
+}
+
+}
+
+/* ==================================
+        Tablet / iPad
+================================== */
+
+@media (max-width:992px){
+
+.notification-panel{
+
+width:340px;
+
+right:15px;
+
+top:70px;
+
+}
+
+.notification-header h3{
+
+font-size:18px;
+
+}
+
+.notification-item{
+
+padding:15px;
+
+}
+
+.notification-icon{
+
+width:46px;
+height:46px;
+
+font-size:22px;
+
+}
+
+}
+
+/* ==================================
+          Mobile
+================================== */
+
+@media (max-width:768px){
+
+.notification-panel{
+
+position:fixed;
+
+left:0;
+right:0;
+top:70px;
+
+width:100%;
+
+max-height:calc(100vh - 70px);
+
+border-radius:20px 20px 0 0;
+
+animation:slideUp .3s ease;
+
+}
+
+.notification-header{
+
+padding:16px;
+
+}
+
+.notification-header h3{
+
+font-size:18px;
+
+}
+
+.notification-item{
+
+padding:15px;
+
+gap:12px;
+
+}
+
+.notification-icon{
+
+width:44px;
+height:44px;
+
+font-size:20px;
+
+}
+
+.notification-content h4{
+
+font-size:15px;
+
+}
+
+.notification-content p{
+
+font-size:13px;
+
+}
+
+.notification-footer{
+
+flex-direction:column;
+
+}
+
+.mark-read-btn,
+.view-all-btn{
+
+width:100%;
+
+}
+
+}
+
+/* ==================================
+      Small Mobile
+================================== */
+
+@media (max-width:480px){
+
+.notification-panel{
+
+top:65px;
+
+}
+
+.notification-header{
+
+padding:15px;
+
+}
+
+.notification-item{
+
+padding:14px;
+
+}
+
+.notification-icon{
+
+width:40px;
+height:40px;
+
+font-size:18px;
+
+}
+
+.notification-content h4{
+
+font-size:14px;
+
+}
+
+.notification-content p{
+
+font-size:12px;
+
+}
+
+.notification-time{
+
+font-size:11px;
+
+}
+
+}
+
+/* ==================================
+      Slide Up Animation
+================================== */
+
+@keyframes slideUp{
+
+from{
+
+transform:translateY(100%);
+
+opacity:0;
+
+}
+
+to{
+
+transform:translateY(0);
+
+opacity:1;
+
+}
+
+}

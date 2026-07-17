@@ -1,0 +1,281 @@
+/* ==========================================
+   Dashboard Content
+========================================== */
+
+.dashboard-content {
+  margin-left: 250px;
+  min-height: 100vh;
+  background: #f5f7fb;
+  transition: margin-left 0.3s ease;
+}
+
+/* ==========================================
+   Wrapper
+========================================== */
+
+.dashboard-wrapper {
+  padding: 25px;
+}
+
+.dashboard-wrapper h1 {
+  font-size: 36px;
+  color: #222;
+  margin-bottom: 20px;
+}
+
+/* ==========================================
+   Quick Actions
+========================================== */
+
+.quick-actions {
+  margin-top: 25px;
+
+  display: grid;
+
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+
+  gap: 20px;
+}
+
+.action-card {
+  background: #fff;
+
+  border-radius: 18px;
+
+  padding: 30px 20px;
+
+  text-align: center;
+
+  cursor: pointer;
+
+  box-shadow: 0 6px 18px rgba(0,0,0,.08);
+
+  transition: all .3s ease;
+}
+
+.action-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 25px rgba(0,0,0,.15);
+}
+
+.action-card div {
+  font-size: 42px;
+}
+
+.action-card span {
+  display: block;
+  margin-top: 15px;
+  font-size: 16px;
+  color: #555;
+  font-weight: 500;
+}
+
+/* ==========================================
+   Contacts
+========================================== */
+
+.contacts-section {
+  margin-top: 35px;
+}
+
+.contacts-section h2 {
+  margin-bottom: 20px;
+  color: #222;
+}
+
+.contacts-grid {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.contact-card {
+  width: 120px;
+
+  background: white;
+
+  padding: 18px;
+
+  border-radius: 16px;
+
+  text-align: center;
+
+  box-shadow: 0 5px 15px rgba(0,0,0,.08);
+
+  cursor: pointer;
+
+  transition: .3s;
+}
+
+.contact-card:hover {
+  transform: translateY(-5px);
+}
+
+.contact-card img {
+  width: 65px;
+  height: 65px;
+
+  border-radius: 50%;
+
+  object-fit: cover;
+}
+
+.contact-card p {
+  margin-top: 10px;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+/* ==========================================
+   Transaction Table
+========================================== */
+
+.table-container {
+  margin-top: 35px;
+  overflow-x: auto;
+}
+
+/* ==========================================
+   Laptop (1024px)
+========================================== */
+
+@media (max-width:1024px){
+
+  .dashboard-content{
+    margin-left:220px;
+  }
+
+  .dashboard-wrapper{
+    padding:20px;
+  }
+
+}
+
+/* ==========================================
+   Tablet (768px)
+========================================== */
+
+@media (max-width:768px){
+
+  .dashboard-content{
+
+    margin-left:80px;
+  }
+
+  .dashboard-wrapper{
+
+    padding:18px;
+  }
+
+  .dashboard-wrapper h1{
+
+    font-size:30px;
+  }
+
+  .quick-actions{
+
+    grid-template-columns:repeat(2,1fr);
+  }
+
+  .contacts-grid{
+
+    justify-content:center;
+  }
+
+}
+
+/* ==========================================
+   Mobile (576px)
+========================================== */
+
+@media (max-width:576px){
+
+  .dashboard-content{
+
+    margin-left:70px;
+  }
+
+  .dashboard-wrapper{
+
+    padding:15px;
+  }
+
+  .dashboard-wrapper h1{
+
+    font-size:26px;
+  }
+
+  .quick-actions{
+
+    grid-template-columns:1fr;
+    gap:15px;
+  }
+
+  .action-card{
+
+    padding:25px;
+  }
+
+  .contact-card{
+
+    width:100px;
+  }
+
+}
+
+/* ==========================================
+   Small Mobile (400px)
+========================================== */
+
+@media (max-width:400px){
+
+  .dashboard-content{
+
+    margin-left:70px;
+  }
+
+  .dashboard-wrapper{
+
+    padding:10px;
+  }
+
+  .dashboard-wrapper h1{
+
+    font-size:22px;
+  }
+
+  .action-card{
+
+    padding:20px;
+  }
+
+  .action-card div{
+
+    font-size:34px;
+  }
+
+  .action-card span{
+
+    font-size:14px;
+  }
+
+}
+
+/* ==========================================
+   Large Desktop
+========================================== */
+
+@media (min-width:1400px){
+
+  .dashboard-content{
+
+    margin-left:270px;
+  }
+
+  .dashboard-wrapper{
+
+    max-width:1500px;
+    margin:auto;
+  }
+
+}
